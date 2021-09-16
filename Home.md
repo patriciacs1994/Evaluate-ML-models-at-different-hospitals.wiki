@@ -2,7 +2,7 @@
 
 Code to complement the evaluation presented in "An evaluation of ML based clinical risk prediction applications in different hospitals". 
 
-## 2. Code organization. 
+## 2. Code organization
 
 ### 2.1 Data preprocessing
 The notebook `1-preprocessing.ipynb` is used to pre-process the log data. It aggregates the logs from the whole period to be studied, extracts the predictions, and transforms them into a dataframe to be easily used. 
